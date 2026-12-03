@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ECCS 2441 - Web Development</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        h1, h2{
+        color: #e85c16; font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        body{
+            color: #333132; background-color: #faf6ee; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        h1.AI, h2.AI, h3.AI {
+        color: #f25b31; font-family: Georgia, 'Times New Roman', Times, serif;
+      }
+
+      table {
+        bgcolor="#f26b27", cellspacing="2",  cellpadding="10";
+      }
+
+      td.AI {
+        background-color: #0b2a3e; color: white;
+      }
+
+      h3.footer, h4.footer{
+        color: #e85c16; text-align: end;
+      }
+
+
+      /* 1. Unvisited link */
+a:link {
+  color: #bd460b; /* Replace with your desired color */
+}
+
+        nav ul{
+            list-style:none;
+            margin:0;
+            padding:0;
+            overflow:hidden;
+            background-color:#2f2f2f;
+        }
+
+        nav li{
+            float:left;
+        }
+
+        nav a{
+            display:block;
+            color:white;
+            padding:20px;
+            text-decoration:none;
+        }
+
+        nav a:hover{
+            background-color:rgb(242,108,40);
+        }
+
+        .active{
+            text-decoration:underline;
+            font-weight:bold;
+        }
+
+        .content{
+            padding:20px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<nav>
+    <ul>
+
+        <li>
+            <a href="/"
+               class="<%= currentPage === 'home' ? 'active' : '' %>">
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a href="/syllabus"
+               class="<%= currentPage === 'syllabus' ? 'active' : '' %>">
+                Syllabus
+            </a>
+        </li>
+
+    </ul>
+</nav>
+
+<div class="content">
+    <%- body %>
+</div>
+
+</body>
+</html>
