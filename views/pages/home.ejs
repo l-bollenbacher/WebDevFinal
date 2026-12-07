@@ -1,25 +1,73 @@
 <main>
 <center>
-<img src="https://www.onu.edu/themes/custom/onu/logo.svg" alt="Ohio Northern University Logo" width="455.6" height="50">
+<img ID="top" src="https://www.onu.edu/themes/custom/onu/logo.svg" alt="Ohio Northern University Logo" width="455.6" height="50">
 </center>
 
-<h1>ECCS 2441 - Web Development</h1>
+<div class="banner-container">
 
-<p>
-Welcome to ECCS 2441: Web Development.
-This course introduces HTML, CSS, JavaScript,
-Node.js, Express, and Sails.
-</p>
+  <img class="banner-slide active"
+       src="/images/banner1.jpg"
+       alt="Banner Image 1">
 
+  <img class="banner-slide"
+       src="/images/banner2.jpg"
+       alt="Banner Image 2">
+
+  <img class="banner-slide"
+       src="/images/banner3.jpg"
+       alt="Banner Image 3">
+
+    <div class="banner-overlay"></div>
+
+    <div class="banner-caption">
+        <h1>ECCS 2441</h1>
+        <p>Bettering Our World Through Web Development</p>
+    </div>
+
+</div>
+
+<script>
+const slides = document.querySelectorAll('.banner-slide');
+let current = 0;
+
+function showSlide(index) {
+    slides.forEach(slide =>
+        slide.classList.remove('active')
+    );
+
+    slides[index].classList.add('active');
+}
+
+setInterval(() => {
+    current = (current + 1) % slides.length;
+    showSlide(current);
+}, 5000);
+</script>
+
+<div>
 <p> 
-Please click on the syllabus page in the top menu bar to view the syllabus
+This is a fall semester course that is all about learning different softwate development languages,
+tools, and techniques for web development!
 </p>
+<ul>
+    <li>
+        You'll learn about front-end development languages, like HTML, CSS, and client-side Javascript.
+    </li>
+
+    <li>
+        There's also server-side HTTP fundamentals such as server-side JavaScript (Node.js, Express, Sails, and MySQL).
+    </li>
+
+    <li>
+        In addition, you'll learn about accessibility and business practices!
+    </li>
+</ul>
+</div>
+
+
 
 <right>
     <img src="https://cdn.freebiesupply.com/logos/large/2x/ohio-northern-university-3-logo-png-transparent.png" alt="Classic Klondike Sweater Logo" width="240" height="240">
 </right>
-
-<hr class="footer"> 
-<h3 class="footer">OHIO NORTHERN UNIVERSITY</h3>
 
 </main>

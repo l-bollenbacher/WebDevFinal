@@ -12,6 +12,10 @@ module.exports.policies = {
 
   '*': 'is-logged-in',
 
+  'BlogController': {
+        '*': true
+    },
+
   // Bypass the `is-logged-in` policy for:
   'entrance/*': true,
   'account/logout': true,
@@ -22,4 +26,5 @@ module.exports.policies = {
   'legal/view-privacy': true,
   'deliver-contact-form-message': true,
 
+  
 };

@@ -22,6 +22,18 @@ module.exports.routes = {
     locals: {
       currentPage: 'syllabus'
     }
-  }
+  },
 
+
+'GET /blog': 'BlogController.index',
+
+'GET /blog/new': 'BlogController.newForm',
+'POST /blog/new': 'BlogController.create',
+
+'GET /blog/edit': 'BlogController.editForm',
+'GET /blog/edit/:id': 'BlogController.editForm',
+
+'POST /blog/edit/:id': 'BlogController.update',
+
+'POST /blog/delete/:id': 'BlogController.destroy',
 };

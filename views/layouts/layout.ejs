@@ -7,12 +7,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <style>
+
+
         h1, h2{
-        color: #e85c16; font-family: Georgia, 'Times New Roman', Times, serif;
+        color: #e85c16;
+        font-family: Georgia, 'Times New Roman', Times, serif;
         }
 
         main{
-            margin-top: 60px;
+            align-content: center;
+            text-align: center;
+            max-width: 700px;
+            padding: 0 20px;
+            margin: 60px auto 0 auto;
         }
 
         body{
@@ -20,50 +27,94 @@
             background-color: #faf6ee; 
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
             margin: 0;
+            align-content: center;
             
         }
 
         h1.AI, h2.AI, h3.AI {
-        color: #f25b31; font-family: Georgia, 'Times New Roman', Times, serif;
-      }
+            color: #f25b31;
+            font-family: Georgia,
+            'Times New Roman', Times, serif;
+        }
 
-      table {
-        bgcolor="#f26b27", cellspacing="2",  cellpadding="10";
-      }
+        ol, ul {
+            display: inline-block;
+            text-align: left;
+        }
 
-      td.AI {
-        background-color: #0b2a3e; color: white;
-      }
+        li.toc {
+            text-align: center;
+        }
+
+        table.simple {
+            background-color: "#f26b27", cellspacing="2",  cellpadding="10";
+            width: 100%;
+            border-collapse: collapse;
+            background: #faf8f5;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+        }
+
+        th.simple {
+            background: #f3eee7;
+            border-bottom: 2px solid #e57200;
+            color: #333;
+        }
+
+    
+        td.AI {
+            background-color: #0b2a3e; color: white;
+            color: white;
+        }
 
         h3.footer{
-        color: #e85c16; text-align: end; vertical-align: middle; margin-bottom: 0;
-      }
+            color: #e85c16;
+            text-align: end;
+            vertical-align: middle;
+            margin-bottom: 0;
+            margin: 0;
+            padding: 20px;
+        }
 
-      hr {
-        background-color: #e85c16;
-        border: none;
-        height: 1.6px;
-      }
+        h4.footer, a.footer {
+            color: #e85c16;
+            text-align: end;
+            vertical-align: middle;
+            margin-bottom: 0;
+            margin: 0;
+            padding-right: 20px;
+        }
+
+        hr {
+            background-color: #e85c16;
+            border: none;
+            height: 1.6px;
+        }
 
 
       /* 1. Unvisited link */
-a:link {
-  color: #bd460b; /* Replace with your desired color */
-}
+        a:link {
+            color: #bd460b; 
+        }
 
-        nav ul{
-            list-style:none;
-            margin:0;
-            padding:0;
-            overflow: auto;
-            background-color:#2f2f2f;
-            box-shadow: 0 4px 8px 0 rgb(47, 47, 47, 0.35), 0 6px 20px 0 rgba(47, 47, 47, 0.35);
+        nav {
+            background-color: #2f2f2f;
+            box-shadow: 0 4px 8px 0 rgb(47 47 47 / 35%),
+                        0 6px 20px 0 rgb(47 47 47 / 35%);
             position: fixed;
             width: 100%;
         }
 
-        nav li{
-            float:left;
+        nav ul {
+            max-width: 700px;
+            margin: 0 auto;
+
+            display: flex;
+            justify-content: center;
+
+            list-style: none;
+            padding: 0;
         }
 
         nav a{
@@ -84,6 +135,205 @@ a:link {
 
         .content{
             padding:20px;
+        }
+
+        .blog-post {
+            text-align: left;
+            background: #faf8f5;
+            padding: 24px;
+            margin: 30px 0;
+            border-radius: 8px;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+        }
+
+        .blog-post h2 {
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        .blog-post p {
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+
+        .post-selector {
+            margin: 30px 0;
+        }
+
+        .post-card {
+            display: block;
+            background: #faf8f5;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 8px;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+            text-decoration: none;
+            color: #bd460b;
+            cursor: pointer;
+        }
+
+        .post-card a {
+            text-decoration: none;
+            color: #bd460b;
+        }
+
+        .post-card:hover {
+            background: #f3eee7;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+
+        button {
+            background: #e57200;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 24px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c55f00;
+        }
+
+        .delete-button {
+            background: #c0392b;
+        }
+
+        .delete-button:hover {
+            background: #962d22;
+        }
+
+        .blog-controls {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .blog-controls input {
+            width: 320px;
+            max-width: 100%;
+        }
+
+        .blog-controls select {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+        }
+
+        .banner-container {
+            position: relative;
+            width: 100%;
+            max-width: 1000px;
+            height: 300px;
+            margin: 0 auto 40px auto;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+        .banner-slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            object-position: center center;
+            display: block;
+            inset: 0;
+        }
+
+        .banner-carousel {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+
+        .banner-slide::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.4);
+            z-index: 1;
+        }
+
+        .banner-slide::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+
+        .banner-slide.active {
+            opacity: 1;
+        }
+
+        .banner-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        .banner-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,.6);
+            z-index: 1;
+        }
+
+        .banner-caption {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+            width: 85%;
+            max-width: 1000px;
+
+            text-align: center;
+            z-index: 2;
+        }
+
+        .banner-caption h1 {
+            margin: 0;
+            font-size: clamp(2rem, 4vw, 4rem);
+            line-height: 1.1;
+            color: #f06414;
+
+            text-shadow:
+                2px 2px 5px rgba(0,0,0,.8),
+                4px 4px 10px rgba(0,0,0,.5);
+        }
+
+        .banner-caption p {
+            margin-top: 0.5rem;
+            font-size: clamp(1rem, 1.8vw, 1.5rem);
+            color: white;
+        }
+
+        .banner-carousel, .banner-slide {
+            z-index: 1;
+        }
+
+        header, .navbar, nav {
+            z-index: 1000;
         }
 
     </style>
@@ -108,6 +358,13 @@ a:link {
             </a>
         </li>
 
+        <li>
+            <a href="/blog"
+               class="<%= currentPage === 'blog' ? 'active' : '' %>">
+                Blog
+            </a>
+        </li>
+
     </ul>
 </nav>
 
@@ -115,5 +372,17 @@ a:link {
     <%- body %>
 </div>
 
+
+<div>
+<hr>
+<h4 class="footer">Dr. Ian Kropp</h4>
+<h4 class="footer">i-kropp@onu.edu</h4>
+<br>
+<h4 class="footer">Site made by Landon Bollenbacher</h4>
+<h3 class="footer">OHIO NORTHERN UNIVERSITY</h3>
+</div>
+
+
 </body>
+
 </html>

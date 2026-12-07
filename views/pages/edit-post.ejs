@@ -1,0 +1,89 @@
+<main>
+
+<h1>Edit Blog Posts</h1>
+
+<h2>Select a Post</h2>
+
+<div class="post-selector">
+
+    <% posts.forEach(post => { %>
+
+        <a class="post-card" href="/blog/edit/<%= post.id %>">
+        <h3><%= post.title %></h3>
+        </a>
+
+    <% }) %>
+
+</div>
+
+<% if (selectedPost) { %>
+
+<hr>
+
+<h2>Editing: <%= selectedPost.title %></h2>
+
+<form
+    action="/blog/edit/<%= selectedPost.id %>"
+    method="POST">
+
+    <label for="title">
+        Title
+    </label>
+
+    <br><br>
+
+    <input
+        type="text"
+        id="title"
+        name="title"
+        value="<%= selectedPost.title %>"
+        required>
+
+    <br><br>
+
+    <label for="body">
+        Body
+    </label>
+
+    <br><br>
+
+    <textarea
+        id="body"
+        name="body"
+        rows="15"
+        required><%= selectedPost.body %>
+    </textarea>
+
+    <br><br>
+
+    <button type="submit">
+        Save Edits
+    </button>
+
+</form>
+
+<br>
+
+<form
+    action="/blog/delete/<%= selectedPost.id %>"
+    method="POST">
+
+    <button
+        class="delete-button"
+        type="submit">
+
+        Delete Post
+
+    </button>
+
+</form>
+
+<% } else { %>
+
+<p>
+Select a post above to begin editing.
+</p>
+
+<% } %>
+
+</main>
