@@ -24,6 +24,13 @@ module.exports.routes = {
     }
   },
 
+  '/blog': {
+    view: 'pages/blog',
+    locals: {
+      currentPage: 'blog'
+    }
+  },
+
 
 'GET /blog': 'BlogController.index',
 

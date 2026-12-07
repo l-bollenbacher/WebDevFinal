@@ -7,7 +7,8 @@ async index(req, res) {
 
   let posts = await BlogPost.find();
 
-  // Search
+  // Search bar functionality
+
   if (search) {
 
     const searchLower = search.toLowerCase();
@@ -19,15 +20,12 @@ async index(req, res) {
 
   }
 
-  // Sort
+  // Sort function
+
   if (sort === 'oldest') {
-
     posts.sort((a, b) => a.id - b.id);
-
   } else {
-
     posts.sort((a, b) => b.id - a.id);
-
   }
 
   return res.view('pages/blog', {
@@ -39,6 +37,8 @@ async index(req, res) {
 
 },
 
+// Sends to create page
+
 async newForm(req, res) {
 
   return res.view('pages/new-post', {
@@ -47,9 +47,9 @@ async newForm(req, res) {
 
 },
 
-async create(req, res) {
+// Creates new blog post based on inserted text
 
-  console.log("CREATE ACTION CALLED");
+async create(req, res) {
 
     const { title, body } = req.body;
 
@@ -65,6 +65,8 @@ async create(req, res) {
     return res.redirect('/blog');
 
   },
+
+  // Post edit form functionality 
 
   async editForm(req, res) {
 
@@ -93,10 +95,8 @@ async create(req, res) {
 
   },
 
-  /**
-   * Update a post
-   * POST /blog/edit/:id
-   */
+  // Updates a post 
+
   async update(req, res) {
 
     const { title, body } = req.body;
@@ -120,10 +120,8 @@ async create(req, res) {
 
   },
 
-  /**
-   * Delete a post
-   * POST /blog/delete/:id
-   */
+  /* Delete a post
+  POST /blog/delete/:id */
   async destroy(req, res) {
 
     const deletedPost = await BlogPost.destroyOne({

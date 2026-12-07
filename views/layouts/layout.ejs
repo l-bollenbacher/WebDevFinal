@@ -8,6 +8,7 @@
 
     <style>
 
+        /* Overall CSS */
 
         h1, h2{
         color: #e85c16;
@@ -20,6 +21,7 @@
             max-width: 700px;
             padding: 0 20px;
             margin: 60px auto 0 auto;
+            height: 100%;
         }
 
         body{
@@ -28,8 +30,21 @@
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
             margin: 0;
             align-content: center;
-            
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
         }
+
+        .content{
+            padding:20px;
+            flex: 1;
+        }
+
+        a:link, a:visited {
+            color: #bd460b; 
+        }
+
+         /* Lists and Tables CSS */
 
         h1.AI, h2.AI, h3.AI {
             color: #f25b31;
@@ -61,47 +76,53 @@
             border-bottom: 2px solid #e57200;
             color: #333;
         }
-
     
         td.AI {
             background-color: #0b2a3e; color: white;
             color: white;
         }
 
-        h3.footer{
-            color: #e85c16;
-            text-align: end;
-            vertical-align: middle;
-            margin-bottom: 0;
-            margin: 0;
+        /* Footer CSS */
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
             padding: 20px;
         }
 
+        h3.footer{
+            margin: 0;
+            padding: 20px 20px 0px 20px;
+        }
+
         h4.footer, a.footer {
-            color: #e85c16;
-            text-align: end;
-            vertical-align: middle;
-            margin-bottom: 0;
+            margin-bottom: 8px;
             margin: 0;
             padding-right: 20px;
         }
 
-        hr {
-            background-color: #e85c16;
-            border: none;
-            height: 1.6px;
+       footer {
+            color: #ffffff;
+            background-color: #2f2f2f;
+            text-align: right;
+            vertical-align: middle;
+            border-top: 3px solid #e85c16;
+            padding: 20px 0;
+            margin-top: 40px;
+            margin-bottom: 0px;
+            box-shadow: 4px 0px 8px 0 rgb(47 47 47 / 30%),
+                        6px 0px 20px 0 rgb(47 47 47 / 30%);
         }
 
 
-      /* 1. Unvisited link */
-        a:link {
-            color: #bd460b; 
-        }
+        /* Nav Bar CSS */
+
 
         nav {
             background-color: #2f2f2f;
             box-shadow: 0 4px 8px 0 rgb(47 47 47 / 35%),
                         0 6px 20px 0 rgb(47 47 47 / 35%);
+            border-bottom: 3px solid #e85c16;
             position: fixed;
             width: 100%;
         }
@@ -117,7 +138,7 @@
             padding: 0;
         }
 
-        nav a{
+        nav a, nav a:visited{
             display:block;
             color:white;
             padding:20px;
@@ -133,9 +154,7 @@
             font-weight:bold;
         }
 
-        .content{
-            padding:20px;
-        }
+        /* Blog Pages CSS */
 
         .blog-post {
             text-align: left;
@@ -192,7 +211,7 @@
 
         button {
             background: #e57200;
-            color: white;
+            color: rgb(0, 0, 0);
             border: none;
             border-radius: 8px;
             padding: 12px 24px;
@@ -231,6 +250,9 @@
             font-family: inherit;
         }
 
+
+        /* Banner CSS */
+
         .banner-container {
             position: relative;
             width: 100%;
@@ -262,20 +284,10 @@
             border-radius: 12px;
         }
 
-
         .banner-slide::before {
             content: "";
             position: absolute;
             inset: 0;
-            background: rgba(0,0,0,0.4);
-            z-index: 1;
-        }
-
-        .banner-slide::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.4);
             z-index: 1;
         }
 
@@ -294,7 +306,7 @@
         .banner-overlay {
             position: absolute;
             inset: 0;
-            background: rgba(0,0,0,.6);
+            background: rgba(0,0,0,.8);
             z-index: 1;
         }
 
@@ -315,7 +327,7 @@
             margin: 0;
             font-size: clamp(2rem, 4vw, 4rem);
             line-height: 1.1;
-            color: #f06414;
+            color: #e57200;
 
             text-shadow:
                 2px 2px 5px rgba(0,0,0,.8),
@@ -331,6 +343,8 @@
         .banner-carousel, .banner-slide {
             z-index: 1;
         }
+
+        /* High Indexing to ensure nav bar remains on top of all other elements */ 
 
         header, .navbar, nav {
             z-index: 1000;
@@ -373,15 +387,13 @@
 </div>
 
 
-<div>
-<hr>
+<footer>
 <h4 class="footer">Dr. Ian Kropp</h4>
 <h4 class="footer">i-kropp@onu.edu</h4>
 <br>
 <h4 class="footer">Site made by Landon Bollenbacher</h4>
 <h3 class="footer">OHIO NORTHERN UNIVERSITY</h3>
-</div>
-
+</footer>
 
 </body>
 

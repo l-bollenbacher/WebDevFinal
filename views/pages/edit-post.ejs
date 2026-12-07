@@ -41,49 +41,30 @@
 
     <br><br>
 
-    <label for="body">
-        Body
-    </label>
+    <label for="body"> Body </label>
 
     <br><br>
 
-    <textarea
-        id="body"
-        name="body"
-        rows="15"
-        required><%= selectedPost.body %>
-    </textarea>
+    <textarea id="body" name="body" rows="15" required><%= selectedPost.body %></textarea>
 
     <br><br>
 
-    <button type="submit">
-        Save Edits
-    </button>
+    <button type="submit"> Save Edits </button>
 
 </form>
 
 <br>
 
-<form
-    action="/blog/delete/<%= selectedPost.id %>"
-    method="POST">
+<form action="/blog/delete/<%= selectedPost.id %>" method="POST">
 
-    <button
-        class="delete-button"
-        type="submit">
-
-        Delete Post
-
-    </button>
+    <button class="delete-button" type="submit"> Delete Post </button>
 
 </form>
 
 <% } else { %>
-
 <p>
 Select a post above to begin editing.
 </p>
-
 <% } %>
 
 </main>
