@@ -10,14 +10,23 @@
 
         /* Overall CSS */
 
+        h1{
+            font-size: 32pt;
+        }
+
+        h2{
+            font-size: 22pt;
+        }
+
         h1, h2{
         color: #e85c16;
         font-family: Georgia, 'Times New Roman', Times, serif;
         }
 
+
         main{
             align-content: center;
-            text-align: center;
+            text-align: left;
             max-width: 700px;
             padding: 0 20px;
             margin: 60px auto 0 auto;
@@ -44,6 +53,7 @@
             color: #bd460b; 
         }
 
+
          /* Lists and Tables CSS */
 
         h1.AI, h2.AI, h3.AI {
@@ -51,6 +61,8 @@
             font-family: Georgia,
             'Times New Roman', Times, serif;
         }
+
+        
 
         ol, ul {
             display: inline-block;
@@ -71,15 +83,48 @@
             box-shadow: 0 1px 6px rgba(0,0,0,0.05);
         }
 
+        tbody tr:nth-child(even) {
+            background-color: #e8e8e8;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: #faf8f5;
+        }
+
         th.simple {
             background: #f3eee7;
+            border-top: 1px solid #ccc;
             border-bottom: 2px solid #e57200;
+            border-left: 1px solid #ccc;
+            border-right: 1px solid #ccc;
             color: #333;
+        }
+
+        td {
+            border: 1px solid #ccc;
+        }
+
+        td, th {
+            padding-top: 8px;
+            padding-bottom: 8px;
+            padding-left: 5px;
+            padding-right: 5px;
         }
     
         td.AI {
             background-color: #0b2a3e; color: white;
             color: white;
+            text-align: left;
+            border: none;
+        }
+
+        ul ul {
+            display: block;
+            margin-left: 2rem;
+        }
+
+        ul li {
+            display: list-item;
         }
 
         /* Footer CSS */
@@ -130,10 +175,8 @@
         nav ul {
             max-width: 700px;
             margin: 0 auto;
-
             display: flex;
             justify-content: center;
-
             list-style: none;
             padding: 0;
         }
@@ -155,6 +198,10 @@
         }
 
         /* Blog Pages CSS */
+
+        Blogheader {
+            text-align: center;
+        }
 
         .blog-post {
             text-align: left;
@@ -251,7 +298,11 @@
         }
 
 
-        /* Banner CSS */
+        /* Homepage CSS */
+
+        home p{
+           font-size: 16pt; 
+        }
 
         .banner-container {
             position: relative;
@@ -325,7 +376,7 @@
 
         .banner-caption h1 {
             margin: 0;
-            font-size: clamp(2rem, 4vw, 4rem);
+            font-size: 80px;
             line-height: 1.1;
             color: #e57200;
 
@@ -336,13 +387,32 @@
 
         .banner-caption p {
             margin-top: 0.5rem;
-            font-size: clamp(1rem, 1.8vw, 1.5rem);
+            font-size: 30px;
             color: white;
         }
 
         .banner-carousel, .banner-slide {
             z-index: 1;
         }
+
+        HomeSegment1, HomeSegment2, HomeSegment3 {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        HomeSegment1 p, HomeSegment2 p, HomeSegment3 p {
+            font-size: 14pt;
+        }
+
+        HomeSegment1 img, HomeSegment2 img, HomeSegment3 img {
+            width: 50%;
+            height: 50%;
+            box-shadow: 2px 2px 5px rgba(0,0,0,.2),
+                        4px 4px 10px rgba(0,0,0,.2);
+        }
+
 
         /* High Indexing to ensure nav bar remains on top of all other elements */ 
 
