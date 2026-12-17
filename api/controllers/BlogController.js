@@ -120,8 +120,8 @@ async create(req, res) {
 
   },
 
-  /* Delete a post
-  POST /blog/delete/:id */
+  // Delete a post
+
   async destroy(req, res) {
 
     const deletedPost = await BlogPost.destroyOne({
